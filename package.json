@@ -1,0 +1,23 @@
+{
+  "name": "ku-book-trade",
+  "version": "1.0.0",
+  "description": "Korea University Used Textbook Trading Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "npx electron-packager. ku-book-trade --platform=win32 --arch=x62 --out=dist"
+  },
+  "keywords": [],
+  "author": "Antigravity",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "electron-packager": "^17.1.2"
+  },
+  "overrides": {
+    "yauzl": "^3.3.1"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  }
+}
